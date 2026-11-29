@@ -1,4 +1,5 @@
 # Sumi
+(source repo is private while i refactor v2, happy to walk through the architecture!)
 
 Local AI VTuber engine built from scratch in **C++17** and **Python**. Uses a custom fine-tuned Llama 3.1 model, ChromaDB vector memory, real-time voice input/output, live stream chat ingestion, and VTube Studio WebSocket integration.
 
